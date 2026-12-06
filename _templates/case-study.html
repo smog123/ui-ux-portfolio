@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PROJECT NAME case study — [Your Name], UI/UX Designer</title>
+  <meta name="description" content="ONE-SENTENCE PROJECT SUMMARY">
+  <meta property="og:title" content="PROJECT NAME — UI/UX case study">
+  <meta property="og:description" content="ONE-SENTENCE PROJECT SUMMARY">
+  <meta property="og:type" content="article">
+  <meta name="theme-color" content="#f6f5f1">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <script src="../../assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../">[Your Name]<small>UI/UX Designer</small></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../../">Home</a></li>
+          <li><a href="../" aria-current="page">Work</a></li>
+          <li><a href="../../about.html">About</a></li>
+          <li><a href="../../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!--
+      CASE STUDY TEMPLATE
+      1. Copy this file to projects/<project-slug>/index.html (paths below assume that depth).
+      2. Put images in assets/img/<project-slug>/ (WebP or PNG; always set width and height).
+      3. Replace every UPPERCASE placeholder. Keep only sections you have real material for.
+      4. Add a project card to projects/index.html (and to the home page if it's featured).
+      5. Run: python3 scripts/check_links.py
+      Patterns available: .facts, .plate, .phones (--1/--2), .split, .points, .decision, .rules, .table-wrap, .note
+      Wrap an <img> in <a class="zoom" href="same-image"> to make it open in the lightbox.
+    -->
+    <header class="cs-hero wrap">
+      <p class="eyebrow">Case study · PROJECT TYPE</p>
+      <h1>PROJECT NAME — SHORT DESCRIPTIVE TITLE</h1>
+      <p class="lede">ONE OR TWO SENTENCES: WHAT IT IS AND WHO IT'S FOR.</p>
+      <dl class="facts">
+        <div><dt>My role</dt><dd>UI/UX Designer</dd></div>
+        <div><dt>Project type</dt><dd>PROJECT TYPE, DATE</dd></div>
+        <div><dt>Platform</dt><dd>PLATFORM</dd></div>
+        <div><dt>Scope</dt><dd>SCOPE</dd></div>
+        <div><dt>Tools</dt><dd>TOOLS</dd></div>
+      </dl>
+      <figure class="cs-cover plate plate--bare">
+        <img src="../../assets/img/PROJECT-SLUG/COVER.webp" width="WIDTH" height="HEIGHT" fetchpriority="high" alt="DESCRIBE THE COVER IMAGE">
+      </figure>
+    </header>
+
+    <div class="wrap cs-layout">
+      <nav class="toc" aria-label="Case study sections">
+        <ol>
+          <li><a href="#problem">Problem</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#screens">Key screens</a></li>
+          <li><a href="#reflection">Reflection</a></li>
+        </ol>
+      </nav>
+      <article class="cs-body">
+        <section class="cs-section" id="problem" aria-labelledby="problem-h">
+          <h2 id="problem-h">The problem</h2>
+          <p class="cs-text">WHAT PROBLEM, FOR WHOM. LABEL ASSUMPTIONS AS ASSUMPTIONS.</p>
+        </section>
+        <section class="cs-section" id="process" aria-labelledby="process-h">
+          <h2 id="process-h">Process</h2>
+          <p class="cs-text">FLOWS, WIREFRAMES, SYSTEM. EXPLAIN DECISIONS, NOT JUST STEPS.</p>
+        </section>
+        <section class="cs-section" id="screens" aria-labelledby="screens-h">
+          <h2 id="screens-h">Key screens</h2>
+          <div class="split">
+            <figure><div class="phones phones--1">
+              <a class="zoom" href="../../assets/img/PROJECT-SLUG/SCREEN.webp"><img src="../../assets/img/PROJECT-SLUG/SCREEN.webp" width="WIDTH" height="HEIGHT" loading="lazy" decoding="async" alt="DESCRIBE THE SCREEN"></a>
+            </div></figure>
+            <div>
+              <ul class="points"><li><strong>POINT</strong>EXPLANATION.</li></ul>
+              <p class="decision"><b>Decision</b>WHAT YOU DECIDED AND WHY.</p>
+            </div>
+          </div>
+        </section>
+        <section class="cs-section" id="reflection" aria-labelledby="refl-h">
+          <h2 id="refl-h">Reflection and next steps</h2>
+          <p class="cs-text">WHAT YOU LEARNED, WHAT YOU'D TEST, WHAT YOU'D IMPROVE.</p>
+        </section>
+      </article>
+    </div>
+
+    <div class="wrap"><hr></div>
+    <nav class="wrap next-prev" aria-label="Case study navigation">
+      <a class="link-arrow" href="../"><span class="arrow" aria-hidden="true">←</span> All work</a>
+      <a class="link-arrow" href="../../index.html#contact">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span data-year>2026</span> [Your Name]</span>
+      <a href="#main">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Enlarged image">
+    <button class="lightbox__close" type="button">Close ✕</button>
+    <div class="lightbox__inner"><img alt=""></div>
+  </dialog>
+</body>
+</html>

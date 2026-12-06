@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudyFlow case study — [Your Name], UI/UX Designer</title>
+  <meta name="description" content="StudyFlow: a self-initiated iOS app concept that turns assignment deadlines into a realistic study plan. User flows, wireframes, design system, 23 screens and a clickable prototype.">
+  <meta property="og:title" content="StudyFlow — UI/UX case study">
+  <meta property="og:description" content="A study-planning app concept: flows, wireframes, design system, high-fidelity screens and prototype.">
+  <meta property="og:type" content="article">
+  <meta name="theme-color" content="#f6f5f1">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <script src="../../assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../../">[Your Name]<small>UI/UX Designer</small></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../../">Home</a></li>
+          <li><a href="../" aria-current="page">Work</a></li>
+          <li><a href="../../about.html">About</a></li>
+          <li><a href="../../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ Cover ============ -->
+    <header class="cs-hero wrap">
+      <p class="eyebrow">Case study · iOS app concept</p>
+      <h1>StudyFlow — planning study time around real deadlines</h1>
+      <p class="lede">An iOS app concept that helps university students keep track of assignments and turn deadlines into a realistic study plan.</p>
+
+      <dl class="facts">
+        <div><dt>My role</dt><dd>UI/UX Designer</dd></div>
+        <div><dt>Project type</dt><dd>Self-initiated portfolio project, December 2026</dd></div>
+        <div><dt>Platform</dt><dd>iOS, iPhone 15 frame (393 × 852)</dd></div>
+        <div><dt>Scope</dt><dd>Design system, 9 user flows, 19 wireframes, 23 high-fidelity screens, clickable prototype</dd></div>
+        <div><dt>Tools</dt><dd>Figma. AI tools supported brainstorming, drafting and applying approved changes (see <a href="#process">Process</a>)</dd></div>
+      </dl>
+
+      <figure class="cs-cover plate plate--bare">
+        <img src="../../assets/img/studyflow/hero-composite.webp" width="2918" height="2024" fetchpriority="high"
+             alt="Three StudyFlow screens side by side: Home with the next study session and due tasks, the study plan review with a one-hour shortfall warning, and weekly progress with hours by subject.">
+      </figure>
+
+      <div class="note measure">
+        <p>StudyFlow is a design and prototype project. It hasn't been built or launched, and no user research or usability testing has been carried out yet.</p>
+      </div>
+    </header>
+
+    <div class="wrap cs-layout">
+      <nav class="toc" aria-label="Case study sections">
+        <ol>
+          <li><a href="#role">My role</a></li>
+          <li><a href="#problem">Problem</a></li>
+          <li><a href="#users">Target users</a></li>
+          <li><a href="#strategy">Product strategy</a></li>
+          <li><a href="#ia">IA and flows</a></li>
+          <li><a href="#wireframes">Wireframes</a></li>
+          <li><a href="#design-system">Design system</a></li>
+          <li><a href="#screens">Key screens</a></li>
+          <li><a href="#prototype">Prototype</a></li>
+          <li><a href="#decisions">Design decisions</a></li>
+          <li><a href="#review">Review and limitations</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#reflection">Reflection</a></li>
+        </ol>
+      </nav>
+
+      <article class="cs-body">
+
+        <!-- ============ Role ============ -->
+        <section class="cs-section" id="role" aria-labelledby="role-h">
+          <h2 id="role-h">My role</h2>
+          <p class="cs-text">I was responsible for the user experience and the interface, from defining the problem to the final visual review.</p>
+          <div class="columns columns--2">
+            <div class="skill-group">
+              <h3>UX work</h3>
+              <ul class="plain-list">
+                <li>Defining the problem, target users and design goal</li>
+                <li>Setting the information architecture and navigation</li>
+                <li>Mapping nine user flows with their error cases, and reviewing the wireframes built from them</li>
+                <li>Specifying interaction, empty and error states</li>
+                <li>Defining the prototype journeys</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3>UI work</h3>
+              <ul class="plain-list">
+                <li>Setting the visual direction</li>
+                <li>Colour, type and spacing foundations; reusable components</li>
+                <li>Designing 23 mobile screens</li>
+                <li>Reviewing every screen for consistency, usability and accessibility</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ Problem ============ -->
+        <section class="cs-section" id="problem" aria-labelledby="problem-h">
+          <h2 id="problem-h">The problem</h2>
+          <div class="cs-text">
+            <p class="lede">Students rarely miss a deadline because they don't know about it. They miss it because the work behind it never got scheduled.</p>
+            <p>Coursework sits across a learning platform, a calendar, notes and memory, and none of those tell a student whether the time left is enough.</p>
+            <p><strong>Design premise:</strong> deadlines and study time should sit side by side in one place, and the app should say early, and plainly, when a plan doesn't add up.</p>
+            <p class="muted"><em>This premise is a design assumption based on common student experience, not on research carried out for this project.</em></p>
+
+            <h3>Design goal</h3>
+            <p>Help a student answer three questions at any moment, without the app feeling like another stressful dashboard:</p>
+            <ol>
+              <li><strong>What's next?</strong> Today's session and what's due soon.</li>
+              <li><strong>Will I make it?</strong> Whether the available hours cover the work before each deadline.</li>
+              <li><strong>How am I doing?</strong> Hours studied against a weekly goal.</li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- ============ Users ============ -->
+        <section class="cs-section" id="users" aria-labelledby="users-h">
+          <h2 id="users-h">Target users (assumed)</h2>
+          <div class="table-wrap">
+            <table class="table--wrap table--compact">
+              <tbody>
+                <tr><td>Who</td><td>University students taking several courses at once, planning on their phone between classes</td></tr>
+                <tr><td>Goals</td><td>Hand work in on time, spread effort across the week, see progress</td></tr>
+                <tr><td>Frustrations</td><td>Deadlines scattered across tools; underestimating how long tasks take; plans that ignore how many hours they actually have</td></tr>
+                <tr><td>Needs</td><td>Quick capture of assignments, a clear "due soon" view, early warnings, gentle progress feedback</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="cs-text muted">These are assumptions, not research findings. "Ada, Year 2" in the screens is placeholder content, not a research persona.</p>
+        </section>
+
+        <!-- ============ Strategy ============ -->
+        <section class="cs-section" id="strategy" aria-labelledby="strategy-h">
+          <h2 id="strategy-h">Product strategy and key features</h2>
+          <p class="cs-text">Each feature feeds the next, which is why they belong in one app:</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Feature</th><th scope="col">What it does</th><th scope="col">Why it's here</th></tr></thead>
+              <tbody>
+                <tr><td>Assignments</td><td>Add, edit, filter, complete and delete tasks with subject, priority and estimated effort</td><td>Effort estimates are what the planner needs</td></tr>
+                <tr><td>Deadlines</td><td>Due dates and times, overdue grouping, reminders</td><td>Overdue work is marked with an icon and text, not colour alone</td></tr>
+                <tr><td>Calendar</td><td>Month grid; the selected day lists study sessions and deadlines together</td><td>Seeing sessions next to deadlines is the core idea</td></tr>
+                <tr><td>Study planner</td><td>Choose tasks, hours and session length, generate a plan, review it, save it to the calendar</td><td>Turns deadlines into time and flags shortfalls early</td></tr>
+                <tr><td>Progress</td><td>Hours against a weekly goal, tasks done, streak, hours by subject</td><td>Closes the loop without heavy gamification</td></tr>
+                <tr><td>Notifications</td><td>Reminders, session alerts, overdue notices, plan-ready messages</td><td>Brings the student back at the right moment</td></tr>
+                <tr><td>Profile</td><td>Study goal, subjects, session length, reminders, sign out</td><td>Holds the settings the planner and reminders depend on</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- ============ IA ============ -->
+        <section class="cs-section" id="ia" aria-labelledby="ia-h">
+          <h2 id="ia-h">Information architecture and user flows</h2>
+          <div class="cs-text">
+            <p><strong>Four tabs: Home · Tasks · Calendar · Profile.</strong> Study planner, Progress and Notifications are reached from Home rather than the tab bar. Home is where the student sees the reason to open them: <em>Plan your week</em>, the <em>This week</em> summary and the bell. Four tabs keep each tap target wide and the navigation simple.</p>
+            <p>I mapped nine journeys before designing screens, listing each one's start, actions, decisions, error cases and completion state.</p>
+          </div>
+
+          <figure>
+            <div class="plate">
+              <a class="zoom" href="../../assets/img/studyflow/01-user-flows.webp">
+                <img src="../../assets/img/studyflow/01-user-flows.webp" width="1952" height="3004" loading="lazy" decoding="async" style="max-width: min(100%, 760px); margin-inline: auto"
+                     alt="User flows board: nine journeys, F1 to F9, each shown as a row of steps with decision points in amber, completion states in green and error states in red.">
+              </a>
+            </div>
+            <figcaption>Nine journeys, each with decision points (amber), completions (green) and error states (red). Select the image to enlarge it.</figcaption>
+          </figure>
+
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Journey</th><th scope="col">Main path in the prototype</th></tr></thead>
+              <tbody>
+                <tr><td>F1 Launch &amp; sign in</td><td>Splash → onboarding → Sign up → first-use Home (or Login; Forgot password sheet)</td></tr>
+                <tr><td>F2 Create a task</td><td>"+" on Tasks or Calendar, or <em>Add assignment</em> → Create task → Due date picker</td></tr>
+                <tr><td>F3 Manage tasks</td><td>Tasks → filters, swipe to delete with confirmation, task details</td></tr>
+                <tr><td>F4 Set a deadline</td><td>Task details or Create task → Due → date picker</td></tr>
+                <tr><td>F5 View the calendar</td><td>Calendar → deadline → task details</td></tr>
+                <tr><td>F6 Plan your week</td><td>Home → Study planner → Generate plan → Review → Save to calendar</td></tr>
+                <tr><td>F7 Track progress</td><td>Home <em>This week</em> or <em>Start session</em> → Progress</td></tr>
+                <tr><td>F8 Notifications</td><td>Home bell → Notifications → task, calendar, progress, plan or overdue tasks</td></tr>
+                <tr><td>F9 Profile</td><td>Profile tab → settings → Sign out → Login</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="cs-text">Because the error states were written down at this stage (empty title, past due date, not enough time, permission denied, empty filter), they later became designed screens rather than afterthoughts.</p>
+        </section>
+
+        <!-- ============ Wireframes ============ -->
+        <section class="cs-section" id="wireframes" aria-labelledby="wf-h">
+          <h2 id="wf-h">Wireframes</h2>
+          <p class="cs-text">The wireframes were built from the real component library rather than grey boxes. That let layout, navigation and hierarchy be settled first, and the same components carried straight into high fidelity.</p>
+          <figure>
+            <div class="plate">
+              <a class="zoom" href="../../assets/img/studyflow/02-wireframes.webp">
+                <img src="../../assets/img/studyflow/02-wireframes.webp" width="2918" height="4088" loading="lazy" decoding="async"
+                     alt="Wireframes in four labelled rows: launch, authentication and home; tasks, calendar, planning, progress and profile; additional states such as onboarding slides, create-task validation and plan review; and bottom sheets for forgot password, delete confirmation and the date picker.">
+              </a>
+            </div>
+            <figcaption>19 wireframes in four rows: core screens first, then the states and sheets added after review. Select to enlarge.</figcaption>
+          </figure>
+          <div class="cs-text">
+            <p><strong>What the wireframe review added</strong> (rows 3 and 4):</p>
+            <ul>
+              <li>Three distinct onboarding slides.</li>
+              <li>A validation state for creating a task.</li>
+              <li>A two-step study planner: <em>choose</em>, then <em>review</em>.</li>
+              <li>Bottom sheets over a dimmed screen for forgot password, delete confirmation and the date picker.</li>
+            </ul>
+            <p>Before visual design started, a written high-fidelity plan set out the visual rules, component additions, extra states and review checks.</p>
+          </div>
+        </section>
+
+        <!-- ============ Design system ============ -->
+        <section class="cs-section" id="design-system" aria-labelledby="ds-h">
+          <h2 id="ds-h">Visual design and design system</h2>
+          <h3>Direction: Calm focus</h3>
+          <p class="cs-text">Four rules guided every screen:</p>
+          <div class="rules">
+            <div><h4>Quiet canvas</h4><p>A soft grey page, white cards with a 1 px border, and at most one raised card per screen.</p></div>
+            <div><h4>Blue means act</h4><p>Primary blue only for the main action, active tab, selection, progress and links. One primary button per screen.</p></div>
+            <div><h4>Status carries meaning</h4><p>Red for overdue or invalid, amber for short on time, green for done. Always with an icon or label.</p></div>
+            <div><h4>Type does the hierarchy</h4><p>No decoration, gradients or illustrations.</p></div>
+          </div>
+          <p class="cs-text"><strong>Supporting decisions:</strong> no new colours for high fidelity; neutral subject tags, so colour stays reserved for status; the 34 pt Display style used once, on the splash screen; onboarding visuals built from real components.</p>
+
+          <figure>
+            <div class="plate">
+              <a class="zoom" href="../../assets/img/studyflow/13-visual-language-board.webp">
+                <img src="../../assets/img/studyflow/13-visual-language-board.webp" width="1440" height="2523" loading="lazy" decoding="async" style="max-width: min(100%, 820px); margin-inline: auto"
+                     alt="Visual-language board showing the four principles, colour roles with swatches, the type hierarchy, the spacing scale and a grid of components in use.">
+              </a>
+            </div>
+            <figcaption>The visual-language board: principles, colour roles, type hierarchy, spacing and components in use.</figcaption>
+          </figure>
+
+          <h3>Foundations</h3>
+          <ul class="points cs-text">
+            <li><strong>Colour</strong>A small palette (blue, navy, neutrals, red, amber, green) with semantic tokens on top, such as <code>text/secondary</code>, <code>status/error-text</code> and <code>bg/overlay</code>. Screens use roles, never raw colours.</li>
+            <li><strong>Contrast</strong>WCAG AA was a requirement, including placeholder text, and every colour pair used by the components passes. For example, navy on white is 14.7:1, white on primary blue 6.1:1 and secondary text on the canvas 5.5:1.</li>
+            <li><strong>Typography</strong>Inter, with 15 styles based on the iOS type scale. Title/Large heads tab screens, Title/Small heads sheets, Headline titles cards, and uppercase Caption labels groups.</li>
+            <li><strong>Spacing</strong>A scale of 4 · 8 · 12 · 16 · 24 · 32 · 40 · 48 · 64, with 24 pt screen margins, 16 pt card padding and 8 pt between a label and its content.</li>
+          </ul>
+
+          <h3>Components</h3>
+          <ul class="points cs-text">
+            <li><strong>Library</strong>58 components and component sets, built on these foundations.</li>
+            <li><strong>Targeted variants</strong>For example, a 44 pt segmented control, destructive and loading buttons, overdue and swiped task rows, and a password-visibility toggle.</li>
+            <li><strong>New patterns</strong>Home Header, Session Card, Agenda Item, Week Strip, Notification Row, Profile Header, Subject Progress Row, Step Indicator and Bottom Sheet.</li>
+            <li><strong>One sheet, three uses</strong>The Bottom Sheet has a content slot, so the same component holds the password reset, delete confirmation and date picker.</li>
+          </ul>
+
+          <h3>Accessibility considerations</h3>
+          <ul class="points cs-text">
+            <li><strong>Touch targets</strong>At least 44 pt everywhere. Small buttons were raised from 40 to 44 pt in an early audit, and small icons get 44 pt tap areas.</li>
+            <li><strong>Colour is never the only signal</strong>Overdue items show an icon plus red text; unread notifications show a dot and a heavier title.</li>
+            <li><strong>Helpful errors</strong>Error messages say what to do, for example "Add a title to save this task."</li>
+          </ul>
+        </section>
+
+        <!-- ============ Key screens ============ -->
+        <section class="cs-section" id="screens" aria-labelledby="screens-h">
+          <h2 id="screens-h">Key screens</h2>
+
+          <h3>Sign up and first use</h3>
+          <figure>
+            <div class="plate plate--bare">
+              <a class="zoom" href="../../assets/img/studyflow/flow-sign-up.webp">
+                <img src="../../assets/img/studyflow/flow-sign-up.webp" width="3038" height="1984" loading="lazy" decoding="async"
+                     alt="Sign-up journey in three screens: an onboarding slide previewing due tasks, the Create account form with an inline error on the school email field, and the first-use Home inviting the student to add their first assignment.">
+              </a>
+            </div>
+            <figcaption>Sign up (F1): onboarding → create account (shown with an inline email error) → first-use Home.</figcaption>
+          </figure>
+          <ul class="points cs-text">
+            <li><strong>Onboarding</strong>Each slide previews real app content instead of an illustration.</li>
+            <li><strong>Sign up</strong>Errors appear inline, next to the field, with an example of a valid address.</li>
+            <li><strong>First use</strong>A new account lands on a first-use Home with one clear next step, <em>Add assignment</em>, rather than an empty dashboard.</li>
+          </ul>
+
+          <h3>Home: what's next</h3>
+          <div class="split">
+            <figure>
+              <div class="phones phones--1">
+                <a class="zoom" href="../../assets/img/studyflow/05-home.webp"><img src="../../assets/img/studyflow/05-home.webp" width="786" height="1704" loading="lazy" decoding="async"
+                  alt="Home screen: greeting with date, bell and avatar; an Up next study session card with Start session and Reschedule; Due soon with an overdue task first; and This week progress with a Plan your week button."></a>
+              </div>
+            </figure>
+            <div>
+              <ul class="points">
+                <li><strong>Purpose</strong>Answer "what's next" at a glance.</li>
+                <li><strong>Layout</strong>Greeting, date and bell; the single raised <em>Up next</em> session; <em>Due soon</em>, with the overdue item first and marked with an icon; then <em>This week</em> progress with the planner entry point.</li>
+              </ul>
+              <p class="decision"><b>Decision</b>Home has no navigation bar. The greeting header carries the bell and avatar, which saves vertical space on the busiest screen.</p>
+            </div>
+          </div>
+
+          <h3>Tasks: managing work</h3>
+          <div class="split">
+            <figure>
+              <div class="phones phones--1">
+                <a class="zoom" href="../../assets/img/studyflow/06-tasks.webp"><img src="../../assets/img/studyflow/06-tasks.webp" width="786" height="1704" loading="lazy" decoding="async"
+                  alt="Tasks screen: search, All/Today/Upcoming/Done filter, groups for Overdue, Today and Upcoming with counts, one row swiped to reveal a red Delete action, and an Undo toast above the tab bar."></a>
+              </div>
+            </figure>
+            <div>
+              <ul class="points">
+                <li><strong>Grouping</strong>Overdue, Today and Upcoming, each with a count. Overdue is labelled in error text.</li>
+                <li><strong>Filters</strong>A 44 pt segmented control under search.</li>
+                <li><strong>Feedback</strong>An Undo toast confirms a completed task above the tab bar without covering content.</li>
+              </ul>
+              <p class="decision"><b>Decision</b>Showing both <em>Done</em> and <em>Delete</em> on the swipe made the task title unreadable. Delete became the only swipe action, as in iOS, and completing a task stays with the checkbox.</p>
+              <figure>
+                <div class="plate">
+                  <img src="../../assets/img/studyflow/06-swiped-row-closeup.webp" width="786" height="168" loading="lazy" decoding="async"
+                       alt="Close-up of a swiped task row: the full title 'Chemistry lab report' and due date stay readable beside a single red Delete action.">
+                </div>
+                <figcaption>Delete only, with the full title and due date visible.</figcaption>
+              </figure>
+            </div>
+          </div>
+          <figure>
+            <div class="plate plate--bare">
+              <a class="zoom" href="../../assets/img/studyflow/flow-delete-a-task.webp">
+                <img src="../../assets/img/studyflow/flow-delete-a-task.webp" width="3038" height="1984" loading="lazy" decoding="async"
+                     alt="Delete journey in three screens: the Tasks list with a row swiped to Delete, a bottom sheet asking to delete 'Chemistry lab report' and warning that its linked study session will be removed too, and the Tasks screen again.">
+              </a>
+            </div>
+            <figcaption>Delete a task (F3): swipe → confirm in a bottom sheet → return to Tasks. The sheet names the task and warns that its linked study session goes too. The prototype returns to the same Tasks frame; a list without the deleted task isn't shown.</figcaption>
+          </figure>
+
+          <h3>Creating and editing a task</h3>
+          <figure>
+            <div class="phones phones--2">
+              <a class="zoom" href="../../assets/img/studyflow/07-task-details.webp"><img src="../../assets/img/studyflow/07-task-details.webp" width="786" height="1704" loading="lazy" decoding="async"
+                alt="Edit task screen: title field, grouped rows for subject, due date, reminder, priority and estimated effort, notes, a linked study session and a Delete task action."></a>
+              <a class="zoom" href="../../assets/img/studyflow/07.2-create-task.webp"><img src="../../assets/img/studyflow/07.2-create-task.webp" width="786" height="1704" loading="lazy" decoding="async"
+                alt="New task screen in its validation state: the empty title field is outlined in red with the message 'Add a title to save this task', Save is disabled, and a help line explains that Save turns on once the task has a title."></a>
+            </div>
+            <figcaption>Edit and create share one layout. Right: the validation state for an empty title.</figcaption>
+          </figure>
+          <ul class="points cs-text">
+            <li><strong>One layout for both</strong>Cancel and Save sit in the navigation bar; grouped rows with leading icons hold subject, due date, reminder, priority and effort.</li>
+            <li><strong>Validation</strong>An empty title shows an inline error with an icon. Save is disabled, and a help line explains why.</li>
+            <li><strong>Wording</strong>"Choose subject" rather than "Choose", so it reads as a prompt, not a value.</li>
+          </ul>
+          <figure>
+            <div class="plate plate--bare">
+              <a class="zoom" href="../../assets/img/studyflow/flow-create-a-task.webp">
+                <img src="../../assets/img/studyflow/flow-create-a-task.webp" width="3038" height="1984" loading="lazy" decoding="async"
+                     alt="Create-a-task journey in three screens: the Tasks list with the add button, the New task form in its validation state, and a Due date bottom sheet with a month calendar and time.">
+              </a>
+            </div>
+            <figcaption>Create a task (F2, F4): "+" on Tasks → New task (shown in its validation state) → due date picker sheet.</figcaption>
+          </figure>
+
+          <h3>Calendar</h3>
+          <div class="split">
+            <figure>
+              <div class="phones phones--1">
+                <a class="zoom" href="../../assets/img/studyflow/08-calendar.webp"><img src="../../assets/img/studyflow/08-calendar.webp" width="786" height="1704" loading="lazy" decoding="async"
+                  alt="Calendar screen: Month and Week switch, December 2026 month grid with dots on busy days and the 9th selected, and an agenda listing a study session and a deadline for that day."></a>
+              </div>
+            </figure>
+            <ul class="points">
+              <li><strong>Layout</strong>A Month/Week switch and a month grid. Dots mark days with work, today is in blue text, and the selected day is a filled circle.</li>
+              <li><strong>Agenda</strong>The selected day lists study sessions and deadlines together. A coloured bar plus a "STUDY SESSION" or "DEADLINE" label tells them apart.</li>
+            </ul>
+          </div>
+
+          <h3>Study planner and plan review</h3>
+          <figure>
+            <div class="phones phones--2">
+              <a class="zoom" href="../../assets/img/studyflow/09-study-planner.webp"><img src="../../assets/img/studyflow/09-study-planner.webp" width="786" height="1704" loading="lazy" decoding="async"
+                alt="Study planner step 1: tasks to cover with checkboxes, available time per weekday, an include-weekends toggle, session length options, a warning that there isn't enough time before Friday's essay, and a Generate plan button."></a>
+              <a class="zoom" href="../../assets/img/studyflow/09.2-review.webp"><img src="../../assets/img/studyflow/09.2-review.webp" width="786" height="1704" loading="lazy" decoding="async"
+                alt="Plan review, step 2: Adjust plan at the top right, a banner saying the plan is 1 h short for Friday's essay with an Add weekend sessions action, sessions grouped by day with a '1 h short' tag on Thursday, and a Save to calendar button."></a>
+            </div>
+            <figcaption>Step 1 warns before generating; step 2 points to the short day and offers a fix.</figcaption>
+          </figure>
+          <ul class="points cs-text">
+            <li><strong>Step 1</strong>Choose tasks, available time and session length. A warning appears <em>before</em> generating if the time can't cover the work.</li>
+            <li><strong>Step 2</strong>Sessions are grouped by day. The short day carries a "1 h short" tag, and the banner offers a fix (<em>Add weekend sessions</em>).</li>
+          </ul>
+          <p class="decision cs-text"><b>Decision</b>The review screen was 52 px too tall. Instead of shrinking content, <em>Adjust plan</em> moved into the navigation bar, so <em>Save to calendar</em> stays the single primary action. The screen title was shortened to "Review".</p>
+
+          <h3>Progress</h3>
+          <div class="split">
+            <figure>
+              <div class="phones phones--1">
+                <a class="zoom" href="../../assets/img/studyflow/10-progress.webp"><img src="../../assets/img/studyflow/10-progress.webp" width="786" height="1704" loading="lazy" decoding="async"
+                  alt="Progress screen: a ring showing 12.5 of 15 hours this week, tiles for 8 tasks done and a 5-day streak, and bars for hours by subject: Chemistry 5 h, History 4.5 h, Biology 3 h."></a>
+              </div>
+            </figure>
+            <div>
+              <ul class="points">
+                <li><strong>Contents</strong>Hours against a 15 h weekly goal in a ring, tasks-done and streak tiles, and hours by subject.</li>
+              </ul>
+              <p class="decision"><b>Decision</b>Every subject bar uses the same 15 h scale (5 h = 33%). The bars add up to the ring's 12.5 h, so the numbers on the screen agree with each other.</p>
+            </div>
+          </div>
+
+          <h3>Notifications</h3>
+          <figure>
+            <div class="phones phones--2">
+              <a class="zoom" href="../../assets/img/studyflow/11-notifications.webp"><img src="../../assets/img/studyflow/11-notifications.webp" width="786" height="1704" loading="lazy" decoding="async"
+                alt="Notifications screen: a banner noting that notifications are off with a link to settings, then Today and Earlier groups with unread dots and bolder titles."></a>
+              <a class="zoom" href="../../assets/img/studyflow/11.2-notifications-empty.webp"><img src="../../assets/img/studyflow/11.2-notifications-empty.webp" width="786" height="1704" loading="lazy" decoding="async"
+                alt="Empty notifications screen: a bell icon with 'You're all caught up' and a line explaining that reminders for deadlines and study sessions will appear here."></a>
+            </div>
+            <figcaption>The list and its empty state.</figcaption>
+          </figure>
+          <ul class="points cs-text">
+            <li><strong>Grouping</strong>Today and Earlier. Unread items have a dot plus a heavier title.</li>
+            <li><strong>Destinations</strong>Each notification opens what it refers to: a task, the calendar, progress, the plan or overdue tasks.</li>
+            <li><strong>Permissions</strong>A banner handles notifications being switched off.</li>
+            <li><strong>Empty state</strong>Explains that the list is empty and what will appear there.</li>
+          </ul>
+        </section>
+
+        <!-- ============ Prototype ============ -->
+        <section class="cs-section" id="prototype" aria-labelledby="proto-h">
+          <h2 id="proto-h">Interaction and prototype</h2>
+          <p class="cs-text">The clickable Figma prototype has three start points that together cover all nine journeys: <em>Launch &amp; sign in</em> (Splash), <em>Core productivity</em> (Home) and <em>Plan your week</em> (Study planner).</p>
+          <figure>
+            <div class="plate">
+              <a class="zoom" href="../../assets/img/studyflow/14-prototype-map.webp">
+                <img src="../../assets/img/studyflow/14-prototype-map.webp" width="1440" height="1418" loading="lazy" decoding="async"
+                     alt="Prototype map listing the three start points and the nine journeys, each with its path through the screens and notes on what the prototype covers.">
+              </a>
+            </div>
+            <figcaption>The prototype map documents all nine journeys and where each one starts.</figcaption>
+          </figure>
+          <figure>
+            <div class="plate plate--bare">
+              <a class="zoom" href="../../assets/img/studyflow/flow-plan-your-week.webp">
+                <img src="../../assets/img/studyflow/flow-plan-your-week.webp" width="4024" height="1984" loading="lazy" decoding="async"
+                     alt="Plan-your-week journey in four screens: Home, Study planner step 1, plan review step 2 and the Calendar showing the saved sessions.">
+              </a>
+            </div>
+            <figcaption>Plan your week (F6): <em>Plan your week</em> → <em>Generate plan</em> → <em>Save to calendar</em>.</figcaption>
+          </figure>
+          <ul class="points cs-text">
+            <li><strong>Navigation</strong>The tab bar works on every tab screen. Back, Cancel and tapping a sheet's dimmed background return to the previous screen.</li>
+            <li><strong>Sheets</strong>Bottom sheets open over a dimmed copy of their parent screen.</li>
+            <li><strong>Coverage</strong>Every screen is reachable, and every tap area is at least 44 pt.</li>
+          </ul>
+          <!-- Optional: add a "View the prototype in Figma" link here once the file is shared. -->
+        </section>
+
+        <!-- ============ Decisions ============ -->
+        <section class="cs-section" id="decisions" aria-labelledby="dec-h">
+          <h2 id="dec-h">Design challenges and decisions</h2>
+          <div class="table-wrap">
+            <table class="table--wrap">
+              <thead><tr><th scope="col">Challenge</th><th scope="col">Decision</th><th scope="col">Trade-off</th></tr></thead>
+              <tbody>
+                <tr><td>Not enough study time</td><td>Warn twice: on setup, before generating, and on review, pointing at the short day and offering a fix</td><td>Some repetition, but each warning appears where the student can act on it</td></tr>
+                <tr><td>Clear task creation</td><td>Save disabled until there's a title, with an inline error and a help line</td><td>One more line of text on a short form</td></tr>
+                <tr><td>Empty states</td><td>First use, empty filter and empty notifications designed as real screens, each with a reason and a next step</td><td>More screens to maintain</td></tr>
+                <tr><td>Confirmations and dates</td><td>One Bottom Sheet component with a content slot, over a dimmed screen</td><td>The shell is shared; only the content changes</td></tr>
+                <tr><td>Consistent navigation</td><td>Tab screens: large heading. Pushed screens: centred title with Back. Editors: Cancel/Save</td><td>Home breaks the pattern (no navigation bar) to gain space, deliberately</td></tr>
+                <tr><td>Small screens</td><td>Fixed 393 × 852 frames checked for overflow; where content didn't fit, spacing tightened from 16 to 12 pt locally, or a secondary action moved to the navigation bar</td><td>Some screens sit close to the limit</td></tr>
+                <tr><td>Reuse vs special cases</td><td>Screen-specific needs became component variants (Overdue, Swiped, Loading), not detached copies</td><td>A few fixes needed screen-level overrides</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- ============ Review & limitations ============ -->
+        <section class="cs-section" id="review" aria-labelledby="rev-h">
+          <h2 id="rev-h">Review and limitations</h2>
+          <div class="cs-text">
+            <p>Each build stage was checked for frame size and content overflow, text hidden behind the toast or tab bar, tap areas under 44 pt, and broken or missing prototype links. I then reviewed every screen visually and decided each correction. Examples:</p>
+            <ul>
+              <li>Greeting and notification titles were cut off at one line; they now allow two.</li>
+              <li>The "+" button on Tasks and Calendar wasn't linked and showed grey; it's now linked and brand blue.</li>
+              <li>A swiped row's title was truncated to "Chemis…", which led to the Delete-only swipe.</li>
+              <li>The plan review overflowed by 52 px; <em>Adjust plan</em> moved to the navigation bar and the banner was shortened.</li>
+              <li>Progress bars all showed the same length; they now reflect the real values.</li>
+              <li>New accounts landed on a full Home; they now land on the first-use Home.</li>
+              <li>Wording: "Show upcoming" opened <em>All</em>, so it became "Show all tasks"; "1 h" no longer breaks across lines.</li>
+            </ul>
+
+            <h3>Limitations</h3>
+            <ul>
+              <li>No user research or usability testing has been done yet. The problem, users and feature priorities are design assumptions.</li>
+              <li>The prototype is click-through only: there's no data or real scheduling, text can't be typed, and the planner settings are pre-set. The plan, streak and hours are illustrative.</li>
+              <li>A study timer is out of scope, so <em>Start session</em> opens Progress.</li>
+              <li>There's no dark mode. The work fits Figma's Starter plan, which allows one variable mode.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ============ Process ============ -->
+        <section class="cs-section" id="process" aria-labelledby="proc-h">
+          <h2 id="proc-h">Process</h2>
+          <div class="cs-text">
+            <p>The project ran in stages: foundations → flows → wireframes → high-fidelity plan → three screen groups → review.</p>
+            <ul class="points">
+              <li><strong>Plan, then build</strong>Each stage started with a written plan that I reviewed and approved.</li>
+              <li><strong>Review</strong>I checked the results in rendered screenshots and accepted or rejected each correction.</li>
+              <li><strong>Constraints</strong>The work fits Figma's Starter plan (three pages, one variable mode), which is why the file uses Sections within three pages.</li>
+              <li><strong>AI as a supporting tool</strong>I used an AI assistant (Claude) to brainstorm and draft plans. It also applied the changes I approved to the Figma file through Figma's plugin API. The design decisions, approvals and review were mine.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ============ Reflection ============ -->
+        <section class="cs-section" id="reflection" aria-labelledby="refl-h">
+          <h2 id="refl-h">Reflection and next steps</h2>
+          <div class="columns columns--2">
+            <div>
+              <h3 style="margin-top:0">What I learned</h3>
+              <ul>
+                <li><strong>Error and empty states:</strong> writing them into the flows early made them straightforward to design later.</li>
+                <li><strong>Semantic tokens and component slots:</strong> they kept late changes cheap. The bar fix and the wording fixes didn't require changing shared components.</li>
+                <li><strong>Rendered screens over structure:</strong> several issues, such as cut-off text, unlinked buttons and equal-length bars, only showed up in real renders.</li>
+              </ul>
+              <h3>What I'd validate with students</h3>
+              <ul>
+                <li>Is "not enough time" the real pain, or is it getting started at all?</li>
+                <li>Do students estimate effort per task, or would they skip that field?</li>
+                <li>Is a weekly hour goal motivating or stressful?</li>
+              </ul>
+            </div>
+            <div>
+              <h3 style="margin-top:0">Usability testing (planned, not yet run)</h3>
+              <p>A think-aloud test with 3–5 university students on two tasks: creating an assignment, and planning a study week, including whether they understand the shortfall warning and how to fix it.</p>
+              <h3>What I'd improve</h3>
+              <ul>
+                <li>A study-timer screen to complete the <em>Start session</em> journey.</li>
+                <li>Edit profile, and filtering tasks by tapping a subject on Progress.</li>
+                <li>Dark mode, which needs a second variable mode.</li>
+                <li>Before developer handoff: define the planning logic, design loading, sync-failure and offline states, and specify Dynamic Type and VoiceOver labels.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </article>
+    </div>
+
+    <div class="wrap"><hr></div>
+    <nav class="wrap next-prev" aria-label="Case study navigation">
+      <a class="link-arrow" href="../"><span class="arrow" aria-hidden="true">←</span> All work</a>
+      <a class="link-arrow" href="../../index.html#contact">Get in touch <span class="arrow" aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span data-year>2026</span> [Your Name]</span>
+      <a href="#main">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Enlarged image">
+    <button class="lightbox__close" type="button">Close ✕</button>
+    <div class="lightbox__inner"><img alt=""></div>
+  </dialog>
+</body>
+</html>

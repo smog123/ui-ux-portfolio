@@ -1,0 +1,5 @@
+# GitHub Pages: serve the static files as they are, but don't publish these.
+exclude:
+  - README.md
+  - _templates
+  - scripts
