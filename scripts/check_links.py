@@ -7,6 +7,7 @@ from urllib.parse import urlparse, unquote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP_DIRS = {'.git', '_templates', 'scripts', 'node_modules'}
+SITE_BASE = '/ui-ux-portfolio/'  # GitHub Pages project path; change if the repository is renamed
 
 class P(HTMLParser):
     def __init__(self):
@@ -29,6 +30,8 @@ def target(page, ref):
     if u.scheme or ref.startswith(('mailto:', 'tel:', 'javascript:', '//')): return None, None
     path = unquote(u.path)
     if not path: return page, u.fragment
+    if path.startswith(SITE_BASE):  # absolute paths under the GitHub Pages project path
+        path = os.path.relpath(os.path.join(ROOT, path[len(SITE_BASE):]), os.path.dirname(page))
     t = os.path.normpath(os.path.join(os.path.dirname(page), path))
     if path.endswith('/') or os.path.isdir(t): t = os.path.join(t, 'index.html')
     return t, u.fragment
