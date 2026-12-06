@@ -236,5 +236,13 @@ figcaption { margin-top: .75rem; font-size: .9rem; color: var(--muted); max-widt
 .js .reveal { opacity: 0; transform: translateY(12px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
 .js .reveal.is-in { opacity: 1; transform: none; }
 
+/* Profile photo (About page). Crops to 4:5 without distortion. */
+.profile-photo { margin: var(--space-4) 0 0; width: min(100%, 18rem); }
+.profile-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; border-radius: var(--radius); background: var(--plate); }
+@media (min-width: 900px) {
+  .hero--with-photo { display: grid; grid-template-columns: minmax(0, 1fr) 18rem; gap: var(--space-5); align-items: end; }
+  .hero--with-photo .profile-photo { margin: 0; width: 100%; }
+}
+
 /* 404 */
 .notfound { min-height: 60vh; display: grid; align-content: center; }

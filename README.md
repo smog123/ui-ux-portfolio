@@ -35,21 +35,18 @@ Check links and images after any change:
 python3 scripts/check_links.py
 ```
 
-## Fill in before publishing
+## Personal details
 
-Every placeholder is in square brackets and highlighted in yellow on the page. To list them all:
+Name, introduction, email, LinkedIn and GitHub are filled in on Home and About, and the name appears in every page title and footer. To change them, search the HTML for the old value. For example:
 
 ```bash
-grep -rn "\[Your Name\]\|\[Add your\|\[Optional" --include=*.html .
+grep -rn "Adejumo Oluwasegun" --include=*.html .
 ```
 
-| Placeholder | Where |
-|---|---|
-| `[Your Name]` | Header, footer and page titles on every page, and the intro on Home and About |
-| `[Add your professional email]` | Contact on Home and About. Replace the `<em class="placeholder">…</em>` with `<a href="mailto:you@…">you@…</a>` |
-| `[Add your LinkedIn URL]` | Contact on Home and About. Replace with `<a href="https://www.linkedin.com/in/…">LinkedIn</a>` |
-| `[Add your GitHub URL]` | Contact on Home and About |
-| `[Optional: add a sentence about your background…]` | About page. Delete it if you don't need it |
+### Profile photo
+The About page shows `assets/img/profile.jpg`, beside the introduction on desktop and below it on mobile. To replace it, overwrite that file and update the `width` and `height` on the `<img>` in `about.html`.
+
+The CSS (`.profile-photo`) crops the photo to a 4:5 frame with `object-fit: cover`, so it isn't distorted.
 
 **Optional:** once the Figma file is shared, add a "View the prototype in Figma" link in the case study. A comment marks the spot in the Prototype section.
 
